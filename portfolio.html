@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Learn Through Weeks</title>
+    <link rel="icon" href="nexura logo.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<style>
+*{
+margin: 0;
+padding: 0;
+font-family: Arial, Helvetica, sans-serif;
+color: white;
+
+text-transform: capitalize;
+
+
+
+
+}
+
+body{
+
+    
+ background-color: black;
+
+}
+
+
+.navbar{
+
+    height: 60px;
+    width: 100%;
+    
+
+display: flex;
+box-shadow: 0 2px 6px;
+
+}
+
+.logo{
+
+height: 60px;
+width: 60px;
+background-image: url(nexura\ logo.png);
+background-size: cover;
+
+}
+
+.options{
+height: 60px;
+width: 400px;
+display: flex;
+justify-content: space-between;
+position: absolute;
+right: 10px;
+top: 20px;
+transition: .2s ease-in;
+
+
+
+
+}
+
+
+a:hover{
+
+color: rgb(60, 232, 229);
+ transform: scale(1.2); 
+ cursor: pointer;
+
+}
+
+
+
+
+a{
+
+    color: white;
+    text-decoration: none;
+}
+
+
+.home{
+display: flex;
+align-items: center;
+height: 600Px;
+
+position: absolute;
+top: 50px;
+
+
+}
+
+.homeinfo{
+
+width: 900px;
+padding: 60px;
+
+
+}
+
+.homeinfo h2{
+
+    margin-top: 10px ;
+}
+
+.homeinfo p {
+
+    margin-top: 10px ;
+}
+
+
+
+
+.homeimg {
+  display: flex;
+  justify-content: center; 
+  align-items: center;      
+  width: 350px;
+  position: relative;
+  padding: 5px;
+  background-color: rgb(73, 224, 209);
+  border-radius: 50%;
+}
+
+.imgitem {
+  width: 350px;
+  height: 350px;
+  background-color: rgb(13, 13, 13);
+  border-radius: 50%;
+  overflow: hidden;         
+  display: flex;
+  justify-content: center;  
+  align-items: center;   
+  
+  top: 50px;
+}
+
+.imgitem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     }   
+
+  .allcards {
+  display: flex;
+  flex-wrap: wrap;       
+  justify-content: center;
+  align-items: center;
+  gap: 30px;             
+  width: 100%;
+}
+
+.card:hover{
+
+color: rgb(15, 16, 16);
+ transform: scale(1.1); 
+cursor: pointer;
+}
+
+
+
+
+
+
+  .c{
+   
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+top: 600px;
+margin-top: 10px;
+flex-wrap: wrap;
+gap: 30px
+;
+position: relative;
+
+    
+  }
+
+  .card{
+display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+    height: 100px;
+
+
+    width: 250px;
+background-color: rgb(68, 212, 193);
+padding: 20px;
+box-shadow: 0 2px 6px;
+border-radius: 10px;
+
+align-items: center;
+
+
+
+  }
+
+  .projects{
+
+    height: 150px;
+    width: 1400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+background-color: rgb(67, 203, 194);
+
+position: absolute;
+top: 1100px;
+right: 70px;
+border-radius: 20px;
+
+box-shadow: 0 2px 6px;
+gap: 
+20px;
+
+  }
+
+  .p{
+
+height: 100px;
+width: 200px;
+
+background-color: rgb(247, 243, 243);
+color: rgb(89, 210, 170);
+border-radius: 10px;
+gap: 15px;
+display: flex;
+justify-content: center;
+padding: 10px;
+font-size: 20px;
+font-weight: bold;
+align-items: center;
+
+
+
+
+  }
+  .p:hover{
+
+color: rgb(15, 16, 16);
+ transform: scale(1.1); 
+cursor: pointer;
+}
+
+footer{
+
+height: 200px;
+width: 100%;
+background-color: black;
+box-shadow: 3px 2px 6px;
+position: absolute;
+top: 1400px;
+color: rgb(83, 227, 203);
+text-transform: none;
+display: flex;
+justify-content: center;
+align-items: center;
+transition: none;
+
+flex-direction: column;
+
+}
+
+
+
+@media (max-width: 1024px) {
+      .homeinfo {
+        width: 80%;
+        padding: 40px;
+        text-align: center;
+      }
+
+      .options {
+        width: 300px;
+        right: 5px;
+        top: 15px;
+        font-size: 14px;
+      }
+
+      .homeimg {
+        width: 280px;
+      }
+
+      .imgitem {
+        width: 280px;
+        height: 280px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+      }
+
+      .options {
+        position: static;
+        width: 90%;
+        justify-content: space-around;
+        margin-top: 10px;
+      }
+
+      .home {
+        flex-direction: column;
+        top: 0;
+        height: auto;
+        text-align: center;
+      }
+
+      .homeinfo {
+        padding: 20px;
+        width: 90%;
+      }
+
+      .projects {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+      }
+
+      .p {
+        width: 150px;
+        height: 80px;
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .options a {
+        font-size: 12px;
+      }
+
+      .homeinfo h1 {
+        font-size: 20px;
+      }
+
+      .homeinfo h2 {
+        font-size: 16px;
+      }
+
+      .homeinfo p {
+        font-size: 14px;
+      }
+
+      .card {
+        width: 180px;
+        height: auto;
+        font-size: 14px;
+      }
+
+      .projects {
+        gap: 10px;
+      }
+
+      footer {
+        font-size: 12px;
+        text-align: center;
+      }
+    }
+
+
+</style>
+<body>
+    
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+    </div>
+
+
+    <div style="color: white;  position: absolute ;  top: 20px; left: 65px; font-size: larger;"  > <a href="#">Learnig Throughout The Weeks</a></div>
+
+<div class="options">
+
+<a href="#">Home</a>
+<a href="#">Projects</a>
+<a href="#">About</a>
+<a href="#">Contacts</a>
+
+
+
+</div>
+
+</div>
+
+</header>
+
+<section class="home">
+
+<div class="homeinfo">
+
+    <h1>Welcome to Learn Through Week</h1>
+    <br>
+    <h2 style="color: rgb(63, 228, 184);">Hi, I’m Ankit , a frontend developer.</h2>
+    <p> This website showcases everything I’ve learned throughtout weeks ,from building web layouts to designing creative user interfaces using HTML and CSS. I started learning how to make web pages look neat and creative with HTML and CSS.
+This website is my way of showing what I’ve learned through hands-on practice.</p>
+</div>
+
+
+<div class="homeimg">
+
+<div class="imgitem">
+
+<img src="ankit_crop_-removebg-preview.png" alt="image" height="350px" width="300px">
+
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+<section class="c">
+
+    
+
+    <div class="allcards">
+
+<div class="card"> used tags like header, main , footer, nav, section, div.
+    <br><br>
+    <p>
+
+    </p>
+</div>
+
+
+<div class="card"> Basic syntax ,including style , color property , selectors ,text properties ,units .
+   <br> <p>
+        
+    </p>
+</div>
+
+
+<div class="card">  box , padding ,margine ,border.
+    <br><p>
+        
+    </p>
+</div>
+
+
+
+<div class="card"> background image , z index , position .
+    <br><p>
+        
+    </p>
+</div>
+
+
+
+<div class="card"> flex box , direction , properties , media queries .
+   <br> <p>
+        
+    </p>
+</div>
+
+
+
+
+<div class="card"> transitions ,transformation ,animation , properties , typewritew .
+    <br><p>
+        
+    </p>
+</div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+</section>
+
+
+
+
+<br><br><br> 
+
+
+<div class="projects">
+
+
+
+
+<a class="p" href="index home .html" target="_blank">project 1</a>
+
+<a class="p" href="task 1 .html" target="_blank">project 2</a>
+<a class="p" href="portfolio.html" target="_blank">project 3</a>
+<a class="p" href="index home .html" target="_blank">project 4</a>
+<a class="p" href="task 1 .html" target="_blank">project 5</a>
+
+
+
+
+
+</div>
+
+
+
+<footer>
+
+<p><i class="fa-solid fa-envelope"> </i>email :<a href="ankiitsony02@gmail.com">ankiitsony02@email.com</a></p>
+
+ <br>
+  <p><i class="fa-brands fa-github"></i> Github : 
+ <a href="https://github.com/dashboard">ankiitsony</a></p>
+
+
+<br>
+
+ <p>&copy 2025 learn through week | designed by ankit </p>
+</footer>
+
+
+
+
+</body>
+</html>
